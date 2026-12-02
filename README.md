@@ -1,8 +1,10 @@
-# CSUN University Library Inclusive Description Guidelines
+# CSUN University Library Metadata Guidelines
 
-These guidelines are meant to provide guidance and clarity in the creation of inclusive descriptions for archival materials in finding aids and digital collections metadata. It was created by the University Library's Reparative Description Working Group to better align the inclusive and reparative description efforts across the CSUN University Library.
+There are two parts to this guide: a general outline of local practices for digital collections metadata and guidelines for inclusive metadata.
 
-Current version released on 7/1/2025
+The General Metadata Guidelines were last revised on 12/2/2026.
+
+The Inclusive Metadata Guidelines are meant to provide guidance and clarity in the creation of inclusive descriptions for archival materials in finding aids and digital collections metadata. It was created by the University Library's Reparative Description Working Group to better align the inclusive and reparative description efforts across the CSUN University Library.  The current version was released on 7/1/2025.
 
 [Jekyll]: https://jekyllrb.com
 [Just the Docs]: https://just-the-docs.github.io/just-the-docs/
