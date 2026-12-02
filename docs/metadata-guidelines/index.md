@@ -1,6 +1,8 @@
 ---
 title: Metadata Guidelines
+layout: home
 nav_order: 1
+permalink: /
 ---
 
 ## 1. Introduction
