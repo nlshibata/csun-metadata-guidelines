@@ -1,6 +1,7 @@
 ---
 title: Archival Description Guidelines
-nav_order: 3
+parent: Inclusive Description Guidelines
+nav_order: 2
 ---
 ## 3. Archival description guidelines
 
