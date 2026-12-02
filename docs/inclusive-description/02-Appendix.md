@@ -1,6 +1,7 @@
 ---
 title: Appendix II - Bibliography
-nav_order: 5
+parent: Inclusive Description Guidelines
+nav_order: 4
 ---
 ## Appendix II - Bibliography
 {: .no_toc }
