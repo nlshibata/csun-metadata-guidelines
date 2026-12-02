@@ -1,7 +1,7 @@
 ---
-title: Introduction & Purpose
+title: Inclusive Description Guidelines
 layout: home
-nav_order: 1
+nav_order: 2
 description: "CSUN Inclusive Description Guidelines was created by the Reparative Description Working Group to better align the inclusive and reparative description efforts across the CSUN University Library" 
 permalink: /
 ---
