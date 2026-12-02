@@ -1,8 +1,6 @@
 ---
-title: Introduction
-layout: home
+title: Metadata Guidelines
 nav_order: 1
-permalink: /
 ---
 
 ## 1. Introduction
