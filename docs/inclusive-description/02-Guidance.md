@@ -1,6 +1,7 @@
 ---
 title: General Guidance
-nav_order: 2
+parent: Inclusive Description Guidelines
+nav_order: 1
 ---
 ## 2. General Guidance
 {: .no_toc }
